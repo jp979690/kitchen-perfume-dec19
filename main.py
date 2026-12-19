@@ -17,8 +17,9 @@ TEXT = (
     "and oils to the alcohol, swirl gently (never shake hard), cap, and "
     "rest it dark and cool for 14 days, swirling once a day; then chill "
     "24 hours, filter through a coffee filter into a spray bottle, and "
-    "cure 7 more days before wearing. Safety: patch-test on the inner "
-    "elbow and wait 24 hours, keep off broken skin and out of eyes, never "
+    "cure 7 more days before wearing; label the bottle with the date. "
+    "Safety: patch-test on the inner elbow and wait 24 hours, keep off "
+    "broken skin and out of eyes, never "
     "ingest, keep away from flame while making it, and skip it if you are "
     "pregnant or sensitive to fragrance allergens."
 )
